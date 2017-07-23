@@ -1,1 +1,1 @@
-CSPRNG ISAAC 
+ ISAAC is a cryptographically secure pseudo-random number generator (CSPRNG) and discrete message cipher.
