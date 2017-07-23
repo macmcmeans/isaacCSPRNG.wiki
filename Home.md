@@ -1,1 +1,1 @@
-Welcome to the isaacCSPRNG wiki!
+CSPRNG ISAAC 
