@@ -1,1 +1,1 @@
- ISAAC is a cryptographically secure pseudo-random number generator (CSPRNG) and discrete message cipher.
+ISAAC is a cryptographically secure pseudo-random number generator (CSPRNG) and discrete message cipher. Use it to quickly and securely generate high-quality random numbers, and to encipher discrete messages (vernam). It also creates arbitrary length byte arrays and text strings.
